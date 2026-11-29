@@ -6,6 +6,9 @@ Audit fixed-step indentation measured on nonblank source lines. This Blyx librar
 
 A line can have acceptable length but invalid indentation. Preserve both counts and show the earliest actionable row. [PEP 8, indentation and line length](https://peps.python.org/pep-0008/)
 
+<!-- blyx-repository-traffic -->
+[![GitHub views, clones, stars and forks for blyx-indentsteps](https://raw.githubusercontent.com/Rahulchaube1/blyxxxx/refs/heads/codex/github-traffic/cards/blyx-indentsteps.svg)](https://github.com/Rahulchaube1/blyxxxx/blob/codex/github-traffic/README.md#blyx-indentsteps)
+
 ## Install and run
 
 Install [Blyx 0.2.1](https://www.blyx-lang.space/download) with a Rust toolchain and host linker for native builds.
